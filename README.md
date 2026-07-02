@@ -1,16 +1,20 @@
 **Hey there! 👋**
 
-I'm Jakub, a 3rd-year Computer Science student and aspiring Junior Developer based in Poland.
+I'm Jakub. I'm a 3rd-year Computer Science student based in Poland. 
 
-I love combining technology with my passions, whether it's building full-stack web applications or writing software for Mars rovers. If there's an interesting problem to solve, I'm always eager to dive in, build it, and learn along the way.
+I build full-stack web apps. I also write software for Mars rovers. 
 
-My main tech stack is React, TypeScript, Python, and Django. My favorite tools for getting things done are Docker, Git, and Linux, though I also really enjoy working with ROS2 for my robotics projects.
+If an idea excites me, I just build it. 
 
-I'm currently focused on two main things: developing control software (live video & telemetry) for the Legendary Rover Team, and building SORD — a comprehensive web app to automate the management of doctoral proceedings at my university.
+My main tech stack is React, TypeScript, Python, and Django. 
+
+My go-to tools are Docker, Git, and Linux. I also love using ROS2 for my robotics projects.
+
+Right now, I'm focusing on two big things. First, developing control software for the Legendary Rover Team. Second, building SORD — a web app that automates university workflows.
 
 **Fun Facts:**
 
-* I'm incredibly fascinated by space and robotics
-* I actively follow and invest in the stock market
-* I love hitting the gym or going for a long bike ride to clear my head after coding
-* **Hobbies:** space, robotics, stock market, gym, cycling, movies
+* I am a huge space and robotics fan
+* I actively track and invest in the stock market
+* I hit the gym or bike to clear my head after coding
+* **Hobbies:** space, robotics, stocks, gym, cycling, movies

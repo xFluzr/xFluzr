@@ -1,20 +1,16 @@
-## Hi there, I'm Jakub Jaszcz!👋 
+**Hey there! 👋**
 
-I am a 3rd-year Computer Science student at Rzeszów University of Technology.I have practical experience in web development and teamwork, and I am currently looking for my first commercial role as a Junior Developer to further expand my horizons.
+I'm Jakub, a 3rd-year Computer Science student and aspiring Junior Developer based in Poland.
 
-### 🔭 What I'm currently working on
+I love combining technology with my passions, whether it's building full-stack web applications or writing software for Mars rovers. If there's an interesting problem to solve, I'm always eager to dive in, build it, and learn along the way.
 
-* Building a web application (SORD) to automate the management of doctoral proceedings using React, Python, Django, and Docker.
-* Developing control software, including live video and telemetry, for a Mars rover with the Legendary Rover Team.
+My main tech stack is React, TypeScript, Python, and Django. My favorite tools for getting things done are Docker, Git, and Linux, though I also really enjoy working with ROS2 for my robotics projects.
 
-### 🛠️ Tools and Technologies I use
+I'm currently focused on two main things: developing control software (live video & telemetry) for the Legendary Rover Team, and building SORD — a comprehensive web app to automate the management of doctoral proceedings at my university.
 
-| Category | Technologies |
-| :--- | :--- |
-| **Frontend** | React, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS, Redux |
-| **Backend** | Python, Django, FastAPI, REST API, SQL, PostgreSQL, SQLite, MySQL |
-| **Tools & Other** | Git, GitHub, Docker, Linux, ROS2, Bash, CI/CD (GitHub Actions) |
+**Fun Facts:**
 
-### 📫 How to reach me
-
-* **Email:** jakub.jaszcz538@gmail.com
+* I'm incredibly fascinated by space and robotics
+* I actively follow and invest in the stock market
+* I love hitting the gym or going for a long bike ride to clear my head after coding
+* **Hobbies:** space, robotics, stock market, gym, cycling, movies
